@@ -1,0 +1,22 @@
+title: Elite Window Films – UAE Home Window Tips
+description: Short, practical tips for keeping UAE homes and villas cooler, safer and more private with window film, from Elite Window Films FZE, Sharjah.
+url: https://elitewindowfilms.neocities.org
+baseurl: ""
+lang: en-GB
+timezone: Asia/Dubai
+author: Elite Window Films FZE
+permalink: /:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+social:
+  name: Elite Window Films FZE
+  links:
+    - https://elitewindowfilms.com/
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
