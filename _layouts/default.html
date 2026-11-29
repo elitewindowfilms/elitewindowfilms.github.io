@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | relative_url }}">Elite Window Films<span>UAE Window Film Guide</span></a>
+      <nav>
+        <a href="{{ '/' | relative_url }}">Guides</a>
+        <a href="{{ '/about/' | relative_url }}">About</a>
+        <a href="https://elitewindowfilms.com/">Main website</a>
+        <a class="btn" href="https://elitewindowfilms.com/contact">Free quote</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Elite Window Films FZE</strong> · Business Centre, Sharjah Publishing City Free Zone, Sharjah, UAE · Since 2006</p>
+      <p>Call / WhatsApp <a href="https://wa.me/971567027879">+971 56 702 7879</a> · <a href="mailto:info@elitewindowfilms.com">info@elitewindowfilms.com</a> · <a href="https://elitewindowfilms.com/">elitewindowfilms.com</a></p>
+      <p>Mon–Fri 9:00–16:00 · Installing in every emirate</p>
+    </div>
+  </footer>
+</body>
+</html>
