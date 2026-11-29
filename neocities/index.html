@@ -1,0 +1,20 @@
+---
+layout: default
+title: UAE Home Window Tips
+---
+<section class="hello">
+  <h1>Cooler, safer, more private UAE homes</h1>
+  <p>Short, practical tips on window film for villas and apartments in the UAE: beating the heat, cutting glare, adding privacy and making glass safer. From the installation team at <a href="https://elitewindowfilms.com/">Elite Window Films FZE</a>.</p>
+</section>
+{% if site.posts.size > 0 %}
+<ul class="tips">
+  {% for post in site.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <small>{{ post.date | date: "%-d %b %Y" }}</small>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>The first tip is on its way.</p>
+{% endif %}
