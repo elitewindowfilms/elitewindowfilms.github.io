@@ -1,0 +1,21 @@
+---
+layout: default
+title: UAE Window Film Guide
+---
+<section class="intro">
+  <h1>UAE Window Film Guide</h1>
+  <p>Plain-English guides on solar control, safety, privacy and frosted window film for homes, villas and offices in the UAE. Written by the team at <a href="https://elitewindowfilms.com/">Elite Window Films FZE</a>, Sharjah, installing in every emirate since 2006.</p>
+</section>
+{% if site.posts.size > 0 %}
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <span class="date">{{ post.date | date: "%-d %b %Y" }}</span>
+    {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>The first guide is on its way.</p>
+{% endif %}
