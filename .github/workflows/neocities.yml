@@ -1,0 +1,47 @@
+name: Deploy Neocities site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "neocities/**"
+      - ".github/workflows/neocities.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: neocities-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      NEOCITIES_TOKEN: ${{ secrets.NEOCITIES_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+          working-directory: neocities
+
+      - name: Build site
+        working-directory: neocities
+        run: bundle exec jekyll build -d ../_neo_site
+        env:
+          JEKYLL_ENV: production
+          TZ: Asia/Dubai
+
+      - name: Skip deploy (no Neocities API key yet)
+        if: env.NEOCITIES_TOKEN == ''
+        run: echo "::notice::Add the NEOCITIES_API_TOKEN repository secret to deploy to Neocities."
+
+      - name: Deploy to Neocities
+        if: env.NEOCITIES_TOKEN != ''
+        uses: bcomnes/deploy-to-neocities@v3.0.7
+        with:
+          api_key: ${{ secrets.NEOCITIES_API_TOKEN }}
+          dist_dir: _neo_site
+          cleanup: true
+          neocities_supporter: false
