@@ -8,6 +8,25 @@
   <link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/favicon.png' | relative_url }}">
   <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://elitewindowfilms.com/#business",
+    "name": "Elite Window Films FZE",
+    "url": "https://elitewindowfilms.com/",
+    "logo": "https://elitewindowfilmsuae.wordpress.com/wp-content/uploads/2026/11/elite-window-films-logo-square.png",
+    "image": "https://elitewindowfilmsuae.wordpress.com/wp-content/uploads/2026/11/elite-window-films-logo-square.png",
+    "description": "Window film supply and installation across the UAE since 2006: solar control, safety and security, privacy and frosted films for villas, offices and commercial buildings.",
+    "telephone": "+971567027879",
+    "email": "info@elitewindowfilms.com",
+    "foundingDate": "2006",
+    "address": {"@type": "PostalAddress", "streetAddress": "Business Centre, Sharjah Publishing City Free Zone", "addressLocality": "Sharjah", "addressRegion": "Sharjah", "addressCountry": "AE"},
+    "areaServed": {"@type": "Country", "name": "United Arab Emirates"},
+    "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "16:00"}],
+    "sameAs": [{% for p in site.data.elite.profiles %}{{ p.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+  }
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -29,6 +48,7 @@
       <p><strong>Elite Window Films FZE</strong> · Business Centre, Sharjah Publishing City Free Zone, Sharjah, UAE · Since 2006</p>
       <p>Call / WhatsApp <a href="https://wa.me/971567027879">+971 56 702 7879</a> · <a href="mailto:info@elitewindowfilms.com">info@elitewindowfilms.com</a> · <a href="https://elitewindowfilms.com/">elitewindowfilms.com</a></p>
       <p>Mon–Fri 9:00–16:00 · Installing in every emirate</p>
+      {% assign self = site.url | append: '/' %}{% assign links = site.data.elite.profiles | where_exp: "p", "p.url != self" %}<p class="elite-online">Elite Window Films online: {% for p in links %}<a href="{{ p.url }}" rel="me">{{ p.name }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
     </div>
   </footer>
 </body>
