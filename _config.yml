@@ -1,0 +1,23 @@
+title: Elite Window Films – UAE Window Film Guide
+description: Practical guides on solar control, safety, privacy and frosted window film for UAE homes, villas and offices, from Elite Window Films FZE, Sharjah.
+url: https://elitewindowfilms.github.io
+baseurl: ""
+lang: en-GB
+timezone: Asia/Dubai
+author: Elite Window Films FZE
+permalink: /:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+social:
+  name: Elite Window Films FZE
+  links:
+    - https://elitewindowfilms.com/
+exclude:
+  - neocities
+  - _neo_site
+  - README.md
+  - Gemfile
+  - Gemfile.lock
