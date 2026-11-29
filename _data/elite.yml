@@ -1,0 +1,34 @@
+# Elite Window Films FZE – official online profiles.
+# Used for the "Elite Window Films online" footer row and the sameAs list
+# in the LocalBusiness schema. Add new profiles here (one place per site).
+profiles:
+  - name: Facebook
+    url: https://www.facebook.com/people/Elite-Window-Films-FZE/61576531528771/
+  - name: Instagram
+    url: https://www.instagram.com/elitewindowfilmsfze/
+  - name: LinkedIn
+    url: https://www.linkedin.com/company/88374060
+  - name: Pinterest
+    url: https://www.pinterest.com/elitewindowfilmsuae/
+  - name: Quora
+    url: https://www.quora.com/profile/Elite-Window-Films
+  - name: Medium
+    url: https://medium.com/@elite_window_films
+  - name: Substack
+    url: https://elitewindowfilms.substack.com/
+  - name: Issuu
+    url: https://issuu.com/elitewindowfilms
+  - name: Trustpilot
+    url: https://www.trustpilot.com/review/elitewindowfilms.com
+  - name: Blogger
+    url: https://elitewindowfilmsfze.blogspot.com/
+  - name: Google Sites
+    url: https://sites.google.com/view/elitewindowfilmsuae/
+  - name: WordPress
+    url: https://elitewindowfilmsuae.wordpress.com/
+  - name: Window Film Guide
+    url: https://elitewindowfilms.github.io/
+  - name: Home Window Tips
+    url: https://elitewindowfilms.neocities.org/
+  - name: GitHub
+    url: https://github.com/elitewindowfilms
